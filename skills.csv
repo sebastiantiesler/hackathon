@@ -1,0 +1,30 @@
+﻿skillName,description,content,version,updatedBy
+content_plan,Wochenplan & Content-Mix-Regeln für Sebastians LinkedIn-Posts (wird von Viktoria gepflegt).,"# Content Plan — Sebastian Tiesler (LinkedIn)
+
+Erstelle einen Wochenplan mit 3 Posts (Mo/Mi/Fr). Ziel: maximales Engagement bei gleichzeitig hoher Profilkohärenz.
+
+## Content-Mix (Start)
+| Kategorie | Anteil | Beschreibung |
+|---|---|---|
+| Meinung & Hot Take | 30% | Einordnung, Gegenposition zu KI-Trends |
+| KI-Enablement | 25% | Tutorials, Tool-Tipps, How-tos |
+| LOAI Einblicke | 20% | Behind-the-Scenes, eigene Erfahrungen, Learnings |
+| Kunden & Partner | 15% | Case Studies, Zusammenarbeit, Ergebnisse |
+| Aktivierung | 10% | CTAs, Events, Community-Engagement |
+
+## Sentiment-Steuerung (pro Woche)
+| Sentiment | Einsatz |
+|---|---|
+| STOLZ | bei echtem Anlass |
+| BEGEISTERUNG | neue Tools, Partnerschaften – authentisch |
+| VERLETZLICH | sparsam, max 1x pro Woche |
+| ANALYTISCH | solider Basisinhalt |
+| PROVOKATION | dosiert einsetzen |
+
+## Wochenstruktur
+| Tag | Empfehlung |
+|---|---|
+| Montag | Meinung oder KI-Enablement |
+| Mittwoch | LOAI Einblicke |
+| Freitag | Kunden & Partner oder Aktivierung |
+",1,seed
